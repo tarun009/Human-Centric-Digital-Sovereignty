@@ -27,10 +27,10 @@ Human-Centric Digital Sovereignty Research (2020–2025): Summary of Retrieved P
 | 23  | 2022 | Artificial intelligence and EU security: the false promise of digital sovereignty | Andrea Calderaro et al. | Taylor & Francis |
 | 24  | 2022 | Border security and the digitalisation of<br><br>sovereignty: insights from EU border work | Bruno Oliveira Martins et al. | Taylor & Francis |
 | 25  | 2024 | Data sovereignty: The next frontier for internet policy? | [Jonathon Hutchinson](https://onlinelibrary.wiley.com/authored-by/Hutchinson/Jonathon) et al. | Wiley Online Library |
-| 26  | 2023 | Data Sovereign Humans and the Information Economy: Towards Design Principles for Human Centric B2C Data Ecosystems | Simon Scheider et al. | Hawaii International Conference on System Sciences (HICSS) |
+| 26  | 2023 | Data Sovereign Humans and the Information Economy: Towards Design Principles for Human Centric B2C Data Ecosystems | Simon Scheider et al. | Google Scholar |
 | 27  | 2024 | Digital sovereignty - Rhetoric and reality | Gerda Falkner et al. | Taylor & Francis |
-| 28  | 2020 | The global reach of the EU's approach to digital transformation | Maria Niestadt et al. | European Parliamentary Research Service |
-| 29  | 2024 | From Data Silos to Data Sovereignty: Building a Decentralized Data Ecosystem for Society 5.0 | Partha Shankar Nayak et al. | Educational Administration: Theory and Practice |
+| 28  | 2020 | The global reach of the EU's approach to digital transformation | Maria Niestadt et al. | Google Scholar |
+| 29  | 2024 | From Data Silos to Data Sovereignty: Building a Decentralized Data Ecosystem for Society 5.0 | Partha Shankar Nayak et al. | Google Scholar |
 | 30  | 2023 | Digital Sovereignty and Governance in the Data Economy: Data Trusteeship Instead of Property Rights on Data | Ingrid Schneider | Springer digital library |
 | 31  | 2022 | Speaking sovereignty: the EU in the cyber domain | André Barrinha et al. | Taylor & Francis |
 | 32  | 2024 | The Discursive Struggle for Digital Sovereignty: Security, Economy, Rights and the Cloud Project Gaia-X | Rebecca Adler-Nissen et al. | Wiley Online Library |
@@ -48,27 +48,27 @@ Human-Centric Digital Sovereignty Research (2020–2025): Summary of Retrieved P
 | 44  | 2022 | Narratives of Digital Sovereignty in German<br><br>political discourse | Daniel Lambach et al. | Wiley Online Library |
 | 45  | 2023 | In Search of Digital Sovereignty and Strategic Autonomy: Normative Power Europe to the Test of Its Geopolitical Ambitions | Dennis Broeders et al. | Wiley Online Library |
 | 46  | 2024 | From Market Liberalism to Public Intervention: Digital Sovereignty and Changing European Union Digital Single<br><br>Market Governance | Sebastian Heideb | Wiley Online Library |
-| 47  | 2022 | Linking Data Sovereignty and Data Economy: Arising Areas of Tension | Florian Lauf et al. | Wirtschaftsinformatik |
-| 48  | 2020 | From Data Subjects to Data Sovereigns:<br><br>Addressing the Limits of Data Privacy in the Digital Era | Anne SY Cheung | Oxford Academy |
+| 47  | 2022 | Linking Data Sovereignty and Data Economy: Arising Areas of Tension | Florian Lauf et al. | Google Scholar |
+| 48  | 2020 | From Data Subjects to Data Sovereigns:<br><br>Addressing the Limits of Data Privacy in the Digital Era | Anne SY Cheung | Google Scholar |
 | 49  | 2020 | A Human-centric Perspective on Digital<br><br>Consenting: The Case of GAFAM | Soheil Human et al. | Springer digital library |
 | 50  | 2023 | Improving National Digital Identity Systems Usage: Human-Centric Cyber security Survey | Malyun Hilowle et al. | Taylor & Francis |
-| 51  | 2021 | Ethics On AI and Technology Sovereignty | Roumate F. | Scientific<br><br>Articles |
+| 51  | 2021 | Ethics On AI and Technology Sovereignty | Roumate F. | Google Scholar |
 | 52  | 2020 | Self-Sovereign Identity Specifications:<br><br>Govern Your Identity Through Your Digital Wallet Using Block chain Technology | Nitin Naik et al. | IEEE Xplore |
 | 53  | 2020 | Sovereignty, privacy, and ethics in block chain based identity management systems | Georgy Ishmaev | Springer digital library |
 | 54  | 2023 | Beyond control over data: Conceptualizing data sovereignty from a social contract perspective | [Antragama Ewa Abbas](https://link.springer.com/article/10.1007/s12525-024-00695-2#auth-Antragama_Ewa-Abbas-Aff1) et al. | Springer digital library |
 | 55  | 2024 | Data ecosystem business models: Value propositions and value capture with Artificial Intelligence of Things | Reza Toorajipour et al. | Science Direct |
-| 56  | 2025 | Toward Human-Centered Artificial Intelligence for Users' Digital Well-Being: Systematic Review, Synthesis, and Future Directions | Shin, Y. | JMIR Hum Factors |
+| 56  | 2025 | Toward Human-Centered Artificial Intelligence for Users' Digital Well-Being: Systematic Review, Synthesis, and Future Directions | Shin, Y. | Google Scholar |
 | 57  | 2025 | Attributes of Digital Sovereignty: A Conceptual Framework | Santaniello, M | Taylor & Francis |
 | 58  | 2025 | Digital Sovereignty in the Era of Industry 5.0: Challenges and Opportunities. | Misra, S et al. | Science Direct |
 | 59  | 2025 | Trust, transparency and technology: Providing digital sovereignty through a Digital Rights Platform | Shaffer, G. L | Google Scholar |
 | 60  | 2025 | Human Rights in the Digital Age: Challenges and Emerging Legal<br><br>Frameworks | Rai, Prof. A. K et al. | Google Scholar |
 | 61  | 2025 | Human-centered AI: advancing ethical, transparent, and context-aware systems for sustainable development. Technology in Society | Nizamani, M. M et al. | Science Direct |
-| 62  | 2025 |     |     |     |
-| 63  | 2025 |     |     |     |
-| 64  | 2025 |     |     |     |
-| 65  | 2025 |     |     |     |
-| 66  | 2025 |     |     |     |
-| 67  | 2025 |     |     |     |
-| 68  | 2025 |     |     |     |
-| 69  | 2025 |     |     |     |
-| 70  | 2025 |     |     |     |
+| 62  | 2025 | A systematic literature review furthering the participatory futures and governance debate to capacities. Futures | Akavarapu, S. V. | Science Direct |
+| 63  | 2025 | Integrating digital transformation with human-centric factors strategies to enhance organisational process performance: The H.O.P.E. model. | Chrusciak et al. | Science Direct |
+| 64  | 2025 | Digital-Governance and E-Service Delivery Mechanism for Sustainable Development Goals (SDGS): a Systematic Review | Slathia et al. | Google Scholar |
+| 65  | 2025 | Digital Governance through Self-Regulation. | Navaratna, A. R et al. | Google Scholar |
+| 66  | 2025 | Human-Centered Design and Development in Digital Health: Approaches, challenges, and emerging trends. | Tzimourta, K. D. | Google Scholar |
+| 67  | 2025 | Toward lean industry 5.0: a human-centered model for integrating lean and industry 4.0 in an automotive supplier. | Hines et al. | Taylor & Francis |
+| 68  | 2025 | Artificial Intelligence Literacy as National Strategy: A Systematic Review of Policy, Equity, and Capacity Building across the Global South. | Khodabin, M et al. | Google Scholar |
+| 69  | 2025 | User-centered policy design: challenges and opportunities of its application for social policy in Canada. | Gintova et al. | Taylor & Francis |
+| 70  | 2025 | Citizens' preference for e-participatory governance. | Oludu et al. | Google Scholar |
